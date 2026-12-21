@@ -50,3 +50,7 @@ and either approve it under _Settings > Devices_ (Discover) or use a pairing cod
 
 `docker-compose.yml` builds a static nginx image listening on `8080`. Point Dokploy's domain at the
 `web` service. Optional build arg `VITE_DEFAULT_SERVER_URL` pre-fills the server URL.
+
+The GitHub Actions workflow also publishes the image to `ghcr.io/vbouret/tesserae-websimulator`
+on pushes and tags. Pull requests build the image without publishing it; set the
+`VITE_DEFAULT_SERVER_URL` repository variable to configure the published image.
